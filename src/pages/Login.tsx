@@ -34,7 +34,7 @@ const Login = () => {
           <div className="p-3 bg-primary/10 rounded-full">
             <Film className="w-8 h-8 text-primary" />
           </div>
-          <h1 className="text-3xl font-bold text-foreground">Film Studio Admin</h1>
+          <h1 className="text-3xl font-bold text-foreground">Osman C. Films Admin</h1>
           <p className="text-muted-foreground">Sign in to manage your content</p>
         </div>
 

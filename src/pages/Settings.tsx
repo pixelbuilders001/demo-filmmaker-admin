@@ -37,7 +37,7 @@ const Settings = () => {
           </CardContent>
         </Card>
 
-        <Card className="border-border bg-card">
+        {/* <Card className="border-border bg-card">
           <CardHeader>
             <CardTitle className="text-foreground">Notifications</CardTitle>
             <CardDescription>Manage your notification preferences</CardDescription>
@@ -58,7 +58,7 @@ const Settings = () => {
               <Switch id="upload-notifications" defaultChecked />
             </div>
           </CardContent>
-        </Card>
+        </Card> */}
 
         <Card className="border-border bg-card">
           <CardHeader>

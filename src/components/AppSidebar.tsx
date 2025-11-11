@@ -38,8 +38,8 @@ export function AppSidebar() {
 
   return (
     <Sidebar className={open ? "w-60" : "w-14"}>
-      <div className="p-4 border-b border-sidebar-border">
-        <SidebarTrigger className="ml-auto" />
+      <div className="p-4 border-b border-sidebar-border align-center ">
+        <SidebarTrigger /> Osman C. Films
       </div>
 
       <SidebarContent>
